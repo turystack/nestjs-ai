@@ -3,7 +3,7 @@
 	"name": "@turystack/nestjs-ai",
 	"description": "One call to a language model for NestJS: roles mapped to Anthropic, OpenAI or Gemini by config, answers typed by a zod schema, optional review and rewrite, retries, circuit and a daily token ceiling.",
 	"private": false,
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"type": "module",
 	"packageManager": "pnpm@10.12.3",
 	"sideEffects": false,
